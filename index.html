@@ -141,7 +141,6 @@ td.n{word-break:break-all;color:var(--muted);max-width:520px}
     <button class="tab on" data-view="ads">Creatives</button>
     <button class="tab" data-view="timeline">Timeline</button>
     <button class="tab" data-view="issues">Name issues</button>
-    <button class="tab" data-view="perf">Performance</button>
   </nav>
 </header>
 
@@ -174,7 +173,6 @@ td.n{word-break:break-all;color:var(--muted);max-width:520px}
     <div id="tlList"></div>
   </div>
   <div id="viewIssues" class="hidden"><div class="issuebar" id="issueChips"></div><table><thead><tr><th>Issue</th><th>Platform</th><th>Ad name</th><th>Detail</th></tr></thead><tbody id="issueRows"></tbody></table></div>
-  <div id="viewPerf" class="hidden"><div class="note"><b>Performance is coming next.</b><br>Spend, leads, cost per lead, clicks and CPM will be pulled from Meta Ads per ad and shown here and on each card.</div></div>
 </main>
 <button class="totop" id="totop" aria-label="Back to top">↑ Back to top</button>
 
@@ -269,7 +267,6 @@ function bind(){
     const v = t.dataset.view;
     $('viewAds').classList.toggle('hidden', v !== 'ads');
     $('viewIssues').classList.toggle('hidden', v !== 'issues');
-    $('viewPerf').classList.toggle('hidden', v !== 'perf');
     $('viewTimeline').classList.toggle('hidden', v !== 'timeline');
     $('filters').classList.toggle('hidden', v !== 'ads' && v !== 'timeline');
     if(v === 'timeline' && !tlOpened){ $('fStatus').value = ''; tlOpened = true; }
